@@ -1,1 +1,1 @@
-# NanoLabyrinth
+# Nano-Labyrinth

@@ -1,0 +1,3 @@
+PASS: straight drive, rotation, raycast, chassis collision; 50/50 mazes completed, 0 contacts; simulated time 5.98–208.47s; runtime 27.1s
+
+PASS: GUI creation, step, reset and manual controls using virtual display.
